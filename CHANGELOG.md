@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.7.90](https://github.com/batinicaz/oci-core/compare/v1.7.89...v1.7.90) (2026-12-10)
+
 ### [1.7.89](https://github.com/batinicaz/oci-core/compare/v1.7.88...v1.7.89) (2026-12-09)
 
 ### [1.7.88](https://github.com/batinicaz/oci-core/compare/v1.7.87...v1.7.88) (2026-12-09)
